@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorcado de Ciberseguridad</title>
+    <link rel="icon" href="assets/img/icono.png" type="image/png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <main id="pantalla-principal" class="pantalla activa">
+        <header>
+            <h1>Ahorcado de Ciberseguridad</h1>
+            <div class="estadisticas">
+                <span>Puntaje: <span id="puntaje-txt">0</span></span>
+                <span>Vidas: <span id="vidas-txt">0</span></span>
+            </div>
+        </header>
+        
+        <div class="tablero">
+            <h2 id="categoria-txt">Categoría</h2>
+            <p id="enunciado-txt">Enunciado de la pregunta...</p>
+            
+            <div id="palabra-oculta" class="palabra-container"></div>
+            
+            <div id="teclado" class="teclado-container"></div>
+        </div>
+    </main>
+
+    <section id="pantalla-retroalimentacion" class="pantalla oculta">
+        <div class="modal">
+            <h1 id="resultado-titulo">¡Ganaste!</h1>
+            <p>La palabra era: <strong id="palabra-revelada"></strong></p>
+            <div class="caja-retroalimentacion">
+                <h3>Retroalimentación:</h3>
+                <p id="retroalimentacion-txt"></p>
+            </div>
+            <h2>¿Quieres seguir jugando?</h2>
+            <div class="botones">
+                <button id="btn-si" class="btn btn-verde">Sí</button>
+                <button id="btn-no" class="btn btn-rojo">No</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="pantalla-agradecimiento" class="pantalla oculta">
+        <div class="modal">
+            <h1>¡Gracias por jugar!</h1>
+            <div class="resumen">
+                <p>Puntaje Final: <strong id="puntaje-final">0</strong></p>
+                <p>Partidas Ganadas: <strong id="ganadas-final">0</strong></p>
+                <p>Partidas Perdidas: <strong id="perdidas-final">0</strong></p>
+            </div>
+            <button id="btn-volver-jugar" class="btn btn-azul">Volver a Jugar</button>
+        </div>
+    </section>
+
+    <script src="js/data.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
